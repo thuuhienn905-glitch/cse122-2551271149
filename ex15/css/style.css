@@ -1,0 +1,135 @@
+:root {
+  --nen-trang: #e2e8f0;
+  --vo-may: #111827;
+  --man-hinh: #022c22;
+  --chu-led: #4ade80;
+  --phim-so: #25313f;
+  --phim-op: #0d6efd;
+  --phim-xoa: #dc2626;
+  --phim-bang: #16a34a;
+  --mau-trang: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--nen-trang);
+}
+
+.khung-chinh {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tieu-de-an {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.may-tinh {
+  width: 100%;
+  max-width: 320px;
+  background: var(--vo-may);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.man-hinh {
+  background: var(--man-hinh);
+  color: var(--chu-led);
+  font-family: "Courier New", monospace;
+  text-align: right;
+  padding: 14px 16px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  min-height: 84px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow-wrap: anywhere;
+}
+
+.phep-tinh {
+  font-size: 14px;
+  opacity: 0.85;
+  min-height: 20px;
+}
+
+.ket-qua {
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.luoi-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+}
+
+.luoi-phim button {
+  height: 52px;
+  border: none;
+  border-radius: 10px;
+  color: var(--mau-trang);
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.15s ease, transform 0.1s ease;
+}
+
+.luoi-phim button:hover {
+  filter: brightness(1.15);
+}
+
+.luoi-phim button:active {
+  transform: scale(0.96);
+}
+
+.so {
+  background: var(--phim-so);
+}
+
+.rong {
+  grid-column: span 2;
+}
+
+.op {
+  background: var(--phim-op);
+}
+
+.xoa {
+  background: var(--phim-xoa);
+}
+
+.bang {
+  background: var(--phim-bang);
+}
+
+@media (max-width: 360px) {
+  .may-tinh {
+    padding: 14px;
+  }
+
+  .luoi-phim button {
+    height: 46px;
+    font-size: 16px;
+  }
+}
