@@ -1,0 +1,114 @@
+:root {
+  --xanh-la: #2E7D32;
+  --xanh-la-dam: #1b5e20;
+  --vang: #FFEB3B;
+  --vien-nhat: #e0e6df;
+  --nen-trang: #FFFFFF;
+  --nen-ngoai: #f4f7f4;
+  --mau-chu: #334155;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--nen-ngoai);
+  color: var(--mau-chu);
+  padding: 24px 16px;
+}
+
+.khung-trang {
+  max-width: 1020px;
+  margin: 0 auto;
+  background: var(--nen-trang);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+}
+
+.dau-trang {
+  background: var(--xanh-la);
+  color: var(--vang);
+  text-align: center;
+  padding: 18px 20px;
+}
+
+.dau-trang h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.dan-nhap {
+  color: var(--xanh-la-dam);
+  font-style: italic;
+  padding: 14px 24px;
+  border-bottom: 1px solid var(--vien-nhat);
+  line-height: 1.5;
+}
+
+.luoi-ky-quan {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  padding: 20px 24px;
+}
+
+.the {
+  border: 1px solid var(--vien-nhat);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--nen-trang);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.the:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(46, 125, 50, 0.14);
+}
+
+.the img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 3px solid var(--xanh-la);
+}
+
+.noi-dung-the {
+  padding: 12px 14px 14px;
+}
+
+.noi-dung-the h2 {
+  font-size: 1.02rem;
+  color: var(--xanh-la-dam);
+  margin-bottom: 6px;
+}
+
+.noi-dung-the p {
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: var(--mau-chu);
+}
+
+@media (max-width: 900px) {
+  .luoi-ky-quan {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .luoi-ky-quan {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .dau-trang h1 {
+    font-size: 1.35rem;
+  }
+}
