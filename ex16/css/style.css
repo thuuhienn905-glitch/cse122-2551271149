@@ -172,6 +172,13 @@ li.done .ten-viec {
   filter: brightness(0.95);
 }
 
+.nut-them:focus-visible,
+.muc-chon:focus-visible,
+.nut-xoa:focus-visible {
+  outline: 2px solid var(--tim-chu-dao);
+  outline-offset: 2px;
+}
+
 .chan-trang {
   padding: 14px 24px;
   font-size: 14px;
