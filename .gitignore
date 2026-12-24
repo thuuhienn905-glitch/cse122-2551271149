@@ -1,0 +1,20 @@
+# macOS & Windows OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & temporary files
+*.log
+*.tmp
+__MACOSX/
+
+# Dependencies & build output
+node_modules/
+dist/
+build/
