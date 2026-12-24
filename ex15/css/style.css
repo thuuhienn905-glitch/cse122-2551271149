@@ -99,6 +99,11 @@ body {
   filter: brightness(1.15);
 }
 
+.luoi-phim button:focus-visible {
+  outline: 2px solid var(--chu-led);
+  outline-offset: 2px;
+}
+
 .luoi-phim button:active {
   transform: scale(0.96);
 }
