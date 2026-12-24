@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chuyển đổi giao diện Sáng / Tối bằng CSS Custom Properties và JavaScript.">
+  <title>Bài 22: Chuyển đổi giao diện Sáng / Tối</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="khung-chinh">
+    <header class="thanh-dau">
+      <h1>Chế độ Tối / Sáng</h1>
+      <button
+        type="button"
+        class="cong-gat"
+        id="cong-gat"
+        aria-label="Chuyển đổi chế độ Sáng và Tối"
+        aria-pressed="false"
+      ></button>
+    </header>
+
+    <section class="danh-sach-the" aria-label="Giải thích kỹ thuật">
+      <article class="the">
+        <h2>1. Biến CSS (:root)</h2>
+        <p>Định nghĩa bảng màu sáng trong <code>:root</code> và ghi đè bảng màu tối trong <code>body.toi</code> để tái sử dụng nhất quán trên toàn trang.</p>
+      </article>
+
+      <article class="the">
+        <h2>2. Chuyển đổi bằng JavaScript</h2>
+        <p>Lắng nghe sự kiện <code>click</code> trên nút công tắc để bật/tắt class <code>toi</code> trên thẻ <code>&lt;body&gt;</code> và cập nhật trạng thái hiện tại.</p>
+      </article>
+
+      <article class="the">
+        <h2>3. Chuyển màu mượt</h2>
+        <p>Sử dụng thuộc tính <code>transition</code> cho nền, chữ và viền giúp trải nghiệm chuyển đổi giữa hai chế độ dịu mắt và tự nhiên.</p>
+      </article>
+    </section>
+
+    <footer class="trang-thai" id="trang-thai">
+      Chế độ hiện tại: <strong>Sáng (Light Mode)</strong>
+    </footer>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
