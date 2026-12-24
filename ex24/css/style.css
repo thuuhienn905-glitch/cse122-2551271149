@@ -1,0 +1,147 @@
+:root {
+  --nen-trang: #f8fafc;
+  --nen-the: #FFFFFF;
+  --vien-nhat: #e2e8f0;
+  --tim-chu-dao: #4f46e5;
+  --tim-dam: #4338ca;
+  --nen-tag: #eef2ff;
+  --chu-dam: #1e293b;
+  --chu-nhat: #64748b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 36px 16px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--nen-trang);
+  color: var(--chu-dam);
+}
+
+.khung-chinh {
+  width: 100%;
+  max-width: 980px;
+}
+
+.tieu-de h1 {
+  text-align: center;
+  font-size: 1.85rem;
+  margin-bottom: 34px;
+}
+
+.plans {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+.plan {
+  background: var(--nen-the);
+  border: 1px solid var(--vien-nhat);
+  border-radius: 14px;
+  padding: 26px 22px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+}
+
+.plan.hot {
+  border: 2px solid var(--tim-chu-dao);
+  transform: translateY(-10px);
+  box-shadow: 0 18px 40px rgba(79, 70, 229, 0.22);
+}
+
+.tag {
+  align-self: center;
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--nen-tag);
+  color: var(--tim-dam);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  margin-bottom: 12px;
+}
+
+.plan h2 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.price {
+  color: var(--chu-dam);
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.price span {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--chu-nhat);
+}
+
+.plan ul {
+  list-style: none;
+  flex: 1;
+  margin-bottom: 22px;
+  text-align: left;
+}
+
+.plan li {
+  padding: 8px 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 15px;
+  color: #334155;
+}
+
+.plan li::before {
+  content: "✓ ";
+  color: var(--tim-chu-dao);
+  font-weight: 700;
+}
+
+.nut {
+  display: block;
+  padding: 11px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--tim-chu-dao);
+  color: var(--tim-chu-dao);
+  text-decoration: none;
+  font-weight: 700;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nut:hover {
+  background: var(--nen-tag);
+}
+
+.nut-noi-bat {
+  background: var(--tim-chu-dao);
+  color: var(--nen-the);
+}
+
+.nut-noi-bat:hover {
+  background: var(--tim-dam);
+}
+
+@media (max-width: 768px) {
+  .plans {
+    grid-template-columns: 1fr;
+  }
+
+  .plan.hot {
+    transform: translateY(0);
+  }
+}
