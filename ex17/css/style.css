@@ -128,6 +128,11 @@ body {
   background: var(--cam-dam);
 }
 
+.nut-dang-ky:focus-visible {
+  outline: 2px solid var(--cam-dam);
+  outline-offset: 2px;
+}
+
 .ket-qua-chung {
   margin-top: 14px;
   font-size: 14px;
