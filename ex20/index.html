@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Phòng thí nghiệm 13 hiệu ứng ảnh với CSS3 Filter, Transform và SVG Filter.">
+  <title>Bài 20: Phòng thí nghiệm hiệu ứng ảnh CSS3 & SVG</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg width="0" height="0" class="svg-bo-loc" aria-hidden="true">
+    <defs>
+      <filter id="song">
+        <feTurbulence type="turbulence" baseFrequency="0.03" numOctaves="2" result="nhieu" />
+        <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="12" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+
+  <main class="khung-chinh">
+    <header class="tieu-de">
+      <h1>Phòng thí nghiệm hiệu ứng ảnh CSS3 &amp; SVG</h1>
+    </header>
+
+    <section class="khung-anh" aria-label="Khu vực hiển thị và điều khiển hiệu ứng ảnh">
+      <div class="san-khau">
+        <img
+          src="images/hoahong.gif"
+          alt="Hoa hồng nghệ thuật"
+          width="220"
+          height="220"
+          id="anh-hieu-ung"
+          class="eff-gray"
+        >
+        <p class="chu-anh-kim">Special For You</p>
+      </div>
+
+      <div class="thanh-nut" id="thanh-nut" role="group" aria-label="Chọn hiệu ứng ảnh">
+        <button type="button" class="nut active" data-eff="gray">Gray</button>
+        <button type="button" class="nut" data-eff="xray">Xray</button>
+        <button type="button" class="nut" data-eff="invert">Invert</button>
+        <button type="button" class="nut" data-eff="fliph">FlipH</button>
+        <button type="button" class="nut" data-eff="flipv">FlipV</button>
+        <button type="button" class="nut" data-eff="glow">Glow</button>
+        <button type="button" class="nut" data-eff="shadow">Shadow</button>
+        <button type="button" class="nut" data-eff="bold-shadow">Bold Shadow</button>
+        <button type="button" class="nut" data-eff="drop-shadow">DropShadow</button>
+        <button type="button" class="nut" data-eff="blur">Blur</button>
+        <button type="button" class="nut" data-eff="wave">Wave</button>
+        <button type="button" class="nut" data-eff="mask">Mask</button>
+        <button type="button" class="nut" data-eff="alpha">Alpha</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
