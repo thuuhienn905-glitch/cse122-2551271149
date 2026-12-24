@@ -1,0 +1,94 @@
+:root {
+  --nen-trang: #f1f5f9;
+  --nen-dong-ho: #000000;
+  --nen-chao: #FFFFFF;
+  --mau-chao: #c62828;
+  --mau-tieu-de: #0f172a;
+  --vien-khung: #cbd5e1;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--nen-trang);
+  color: var(--mau-tieu-de);
+}
+
+.khung-chinh {
+  text-align: center;
+  max-width: 100%;
+}
+
+.tieu-de h1 {
+  font-size: 1.25rem;
+  margin-bottom: 18px;
+}
+
+.bang-dong-ho {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 22px;
+  background: var(--nen-chao);
+  border: 1px solid var(--vien-khung);
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  max-width: 100%;
+}
+
+.dong-ho {
+  background: var(--nen-dong-ho);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 10px 14px;
+  box-shadow: inset 0 0 10px rgba(74, 222, 128, 0.2);
+}
+
+.dong-ho img {
+  height: 52px;
+  width: auto;
+  display: block;
+}
+
+.chao {
+  background: var(--nen-chao);
+  color: var(--mau-chao);
+  font-style: italic;
+  font-size: 22px;
+  font-weight: 600;
+  padding: 10px 24px;
+  border-radius: 8px;
+}
+
+@media (max-width: 480px) {
+  .bang-dong-ho {
+    padding: 14px;
+  }
+
+  .dong-ho {
+    padding: 8px 10px;
+  }
+
+  .dong-ho img {
+    height: 38px;
+  }
+
+  .chao {
+    font-size: 18px;
+    padding: 8px 14px;
+  }
+}
