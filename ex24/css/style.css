@@ -150,3 +150,9 @@ body {
     transform: translateY(0);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .nut {
+    transition: none;
+  }
+}
