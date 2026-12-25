@@ -154,3 +154,10 @@ body {
     padding: 20px 16px;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .nhom-truong input,
+  .nut-dang-ky {
+    transition: none;
+  }
+}
