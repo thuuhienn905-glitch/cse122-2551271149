@@ -204,3 +204,12 @@ li.done .ten-viec {
     width: 100%;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .nut-them,
+  .danh-sach li,
+  .o-kiem,
+  .nut-xoa {
+    transition: none;
+  }
+}
