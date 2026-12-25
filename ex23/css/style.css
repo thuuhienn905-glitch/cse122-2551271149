@@ -39,6 +39,11 @@ body {
   overflow: hidden;
   border-radius: 12px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  transition: box-shadow 0.3s ease;
+}
+
+.o-anh:hover {
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.2);
 }
 
 .o-anh img {
