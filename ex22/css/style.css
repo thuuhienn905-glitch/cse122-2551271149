@@ -128,3 +128,13 @@ body.toi .cong-gat::after {
     font-size: 1.25rem;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  body,
+  .cong-gat,
+  .cong-gat::after,
+  .the,
+  .trang-thai {
+    transition: none;
+  }
+}
