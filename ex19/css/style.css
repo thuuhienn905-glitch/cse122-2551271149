@@ -86,3 +86,14 @@ body {
     font-size: 24px;
   }
 }
+
+@media print {
+  body {
+    background: #FFFFFF;
+    padding: 0;
+  }
+
+  .bai-viet img {
+    box-shadow: none;
+  }
+}
