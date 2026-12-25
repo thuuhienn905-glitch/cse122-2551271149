@@ -127,6 +127,11 @@ body {
   background: var(--nen-tag);
 }
 
+.nut:focus-visible {
+  outline: 2px solid var(--tim-chu-dao);
+  outline-offset: 2px;
+}
+
 .nut-noi-bat {
   background: var(--tim-chu-dao);
   color: var(--nen-the);
