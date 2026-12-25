@@ -113,3 +113,15 @@ body {
     columns: 1;
   }
 }
+
+@media print {
+  body {
+    background: #FFFFFF;
+    padding: 0;
+  }
+
+  .khung-bai {
+    box-shadow: none;
+    padding: 0;
+  }
+}
