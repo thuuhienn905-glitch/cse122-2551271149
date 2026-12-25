@@ -178,3 +178,9 @@ main h2 {
     max-width: 160px;
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-doc a {
+    transition: none;
+  }
+}
