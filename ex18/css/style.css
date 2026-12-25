@@ -79,6 +79,7 @@ body {
   border-radius: 8px;
   padding: 16px 20px;
   margin-top: 20px;
+  box-shadow: 0 2px 8px rgba(46, 125, 50, 0.08);
 }
 
 .hop-phu h2 {
